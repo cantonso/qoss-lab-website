@@ -10,7 +10,7 @@ title: "facilities"
 
 ## facilities
 
-A 35 m² laboratory with two optical tables and setups for cryogenic and room-temperature experiments. UAM has its own helium liquefier with recovery lines.
+A 35 m² laboratory with two optical tables and setups for cryogenic and room-temperature experiments. UAM has its own helium liquefier with recovery lines. Temperature and humidity in labs 101 and 201 are monitored continuously — see the [live lab conditions](https://qossuam.netlify.app).
 
 ![Optics on the lab table with red laser light](/img/lab-red.jpg)
 
