@@ -8,7 +8,8 @@ photo: "/img/carlos.jpg"
 Department of Physics of Materials, Faculty of Science
 Universidad Autónoma de Madrid, 28049 Madrid, Spain
 
-🔏 [PGP public key](https://drive.google.com/file/d/1pwKn1z-TeaUrAvmy1rURj3M-266qjVlB/view?usp=share_link)
+🔏 [PGP public key](/carlos-anton-uam.asc) · also on [keys.openpgp.org](https://keys.openpgp.org/search?q=7AE6AEA7C6305E65D185DDCB27CF72C64D7056F6)  
+Fingerprint: `7AE6 AEA7 C630 5E65 D185  DDCB 27CF 72C6 4D70 56F6`
 
 ## links
 

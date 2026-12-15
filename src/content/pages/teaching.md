@@ -49,6 +49,8 @@ Contact us if you'd like to do your TFG or TFM on quantum optics experiments —
 
 <div class="two" style="gap:20px;margin-top:14px"><figure style="margin:0"><img class="wimg" src="/img/ppktp-setup.jpg" alt="Optical table with the ppKTP Sagnac entangled-photon source" loading="lazy"><figcaption class="muted" style="font-size:13px;margin-top:8px">The ppKTP Sagnac source on the optical table: pump optics, the Sagnac loop, and polarisation analysis and fibre coupling for the two photons.</figcaption></figure><figure style="margin:0"><img class="wimg" src="/img/ppktp-sagnac-oven.jpg" alt="Detail of the Sagnac interferometer with the ppKTP crystal oven and the polarising beamsplitter" loading="lazy"><figcaption class="muted" style="font-size:13px;margin-top:8px">Detail of the Sagnac interferometer: the temperature-controlled oven (black housing) holding the ppKTP crystal, next to the dual-wavelength polarising beamsplitter.</figcaption></figure></div>
 
+<figure style="margin:20px 0 0"><img src="/img/chsh-program.jpg" alt="Screenshot of the lab control program during an automated CHSH measurement, showing S = −2.776 ± 0.002" loading="lazy" style="display:block;width:100%;border-radius:6px;box-shadow:var(--shadow)"><figcaption class="muted" style="font-size:13px;margin-top:8px">Our lab control program running an automated CHSH test: net coincidences for the 16 polariser settings and the resulting S = −2.776 ± 0.002, a violation of the classical bound by more than 300 standard deviations.</figcaption></figure>
+
 ## Prácticas externas & research grants
 
 Contact us for “PE curriculares” — with enough time we can design one around your interests. To start research in your 4th year (contact us at the end of the 3rd):
